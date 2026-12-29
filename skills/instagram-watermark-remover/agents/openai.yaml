@@ -1,0 +1,4 @@
+interface:
+  display_name: "Instagram 去水印与剪片尾"
+  short_description: "在本机批量识别并修复 Reels 水印，剪去平台片尾，保留原文件"
+  default_prompt: "使用 $instagram-watermark-remover 在本机处理选中的视频，去水印和片尾，不上传视频或截图。"
